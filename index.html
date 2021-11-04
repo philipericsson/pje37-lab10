@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home | Ithaca Zoo</title>
+  <meta charset="utf-8"/>
+  <link rel="stylesheet" type="text/css" href="styles/site.css">
+</head>
+<body>
+  <!-- Accessibility: Cookie banner should be the first thing that loads. -->
+  <div id="cookie-banner" class="banner">
+    <p>This website uses cookies to ensure you get the best experience on our website.</p>
+    <button type="button" id="cookie-accept-button">Accept</button>
+  </div>
+
+  <header>
+    <div class="logo-nav">
+      <div class="logo">
+        <a class="top" href="index.html"><img alt="Ithaca Zoo Logo" src="images/zoo-logo.png"/></a>
+        <a href="index.html"><span class="top">The Ithaca Zoo</span></a>
+      </div>
+      <nav>
+        <ul>
+          <li class="top"><a href="index.html">Home</a></li>
+          <li class="top"><a href="news.html">Latest News</a></li>
+          <li class="top"><a href="animals.html">Our Animals</a></li>
+          <li class="top"><a href="education.html">Education</a></li>
+        </ul>
+      </nav>
+    </div>
+    <h1>Welcome to the Ithaca Zoo</h1>
+  </header>
+
+  <main>
+    <article>
+      <p>
+        We are a non-profit, home to over 200 animals. We are committed to promoting the advancement of animal care and conservation. As you explore the different habitats and animal species, we hope you will learn more about our mission and join us in goal of ending animal extinction and helping the Earth.
+      </p>
+    </article>
+    <hr/>
+
+    <h2>Explore Your Zoo</h2>
+
+    <div id="featured_links">
+      <div class="featured_link">
+        <figure>
+          <a href="news.html#tigger"><img alt="Tigger, the Tiger" src="images/tiger-square.jpg"/></a>
+          <figcaption><a href="news.html#tigger">Hear the Latest News?</a></figcaption>
+        </figure>
+        <p>Meet Tigger, the Tiger, this month's spotlight animal.</p>
+      </div>
+      <div class="featured_link">
+        <figure>
+          <a href="animals.html#latest"><img alt="Wei Wei, the baby panda" src="images/panda-square.jpg"/></a>
+          <figcaption><a href="animals.html#latest">Who's that New Animal?</a></figcaption>
+        </figure>
+        <p>Check out the newest additions to the Ithaca Zoo Family.</p>
+      </div>
+      <div class="featured_link">
+        <figure>
+          <a href="education.html#collab"><img alt="People Walking" src="images/walking.jpg"/></a>
+          <figcaption><a href="education.html#collab">Education through Exploration!</a></figcaption>
+        </figure>
+        <p>How can I make my zoo experience better? Stop by for more information.</p>
+      </div>
+    </div>
+
+    <article>
+      <h2>Visitor Info</h2>
+      <p>
+        We are located at 123 Imagination Street in Ithaca, NY.
+        We are open every day of the year, including holidays, from 8AM - 8PM.
+        We have a free parking lot located at the front of the park. Please call ahead if you have a bus or oversized vehicle (vans not including mini-vans, trailers, etc.)
+      </p>
+
+      <p>
+        For information about our latest attractions, check out our <a href="news.html">news</a> page.
+      </p>
+
+      <div id="visitor_info">
+        <section>
+          <h3>Schedule</h3>
+          <table>
+            <tr>
+              <th>Sunday</th>
+              <td>10:00 AM - 6:30 PM</td>
+            </tr>
+            <tr>
+              <th>Monday</th>
+              <td>10:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+              <th>Tuesday</th>
+              <td>10:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+              <th>Wednesday</th>
+              <td>10:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+              <th>Thursday</th>
+              <td>10:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+              <th>Friday</th>
+              <td>10:00 AM - 6:30 PM</td>
+            </tr>
+            <tr>
+              <th>Saturday</th>
+              <td>10:00 AM - 6:30 PM</td>
+            </tr>
+          </table>
+        </section>
+
+        <section>
+          <h3>Zoo Map</h3>
+          <figure>
+            <img src="images/map.png" alt="Map of the Ithaca Zoo"/>
+          </figure>
+        </section>
+      </div>
+
+      <section>
+        <h3>Pre-Order Tickets for Express Pick-up</h3>
+
+        <form id="ticketForm" method="post" action="https://www.cs.cornell.edu/courses/cs1300/2020fa/submit.php" novalidate>
+
+          <div id="userNameFeedback" class="formFeedback">∗ Please provide a name for pick-up.</div>
+          <div class="labelComponentPair">
+            <label for="userName">Name: </label>
+            <input id="userName" name="userName" required/>
+          </div>
+
+          <div id="emailFeedback" class="formFeedback">∗ Please enter a valid email address.</div>
+          <div class="labelComponentPair">
+            <label for="userEmail">Email: </label>
+            <input type="email" id="userEmail" name="userEmail" required/>
+          </div>
+
+          <div id="ticketsFeedback" class="formFeedback">∗ Please pre-order at least 1 ticket.</div>
+          <div class="labelComponentPair">
+            <label for="numTickets">Number of Tickets: </label>
+            <input type="number" id="numTickets" name="numTickets" value="1" min="1" required/>
+          </div>
+
+          <div class="labelComponentPair">
+            <label for="pickupLocation">Pickup Location: </label>
+            <select id="pickupLocation" name="pickupLocation">
+              <option value="north">North Entrance</option>
+              <option value="east" selected>East Entrance</option>
+              <option value="downtown">Downtown Ithaca Office</option>
+            </select>
+          </div>
+
+          <button type="submit" class="submit">Pre-Order</button>
+        </form>
+      </section>
+
+    </article>
+  </main>
+  <footer>
+    <p>Copyright 2018 Ithaca Zoo</p>
+  </footer>
+
+  <script type="text/javascript" src="scripts/jquery-3.6.0.js"></script>
+  <script type="text/javascript" src="scripts/cookie-banner.js"></script>
+</body>
+</html>
