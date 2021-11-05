@@ -124,19 +124,19 @@
 
         <form id="ticketForm" method="post" action="https://www.cs.cornell.edu/courses/cs1300/2020fa/submit.php" novalidate>
 
-          <div id="userNameFeedback" class="formFeedback">∗ Please provide a name for pick-up.</div>
+          <div id="userNameFeedback" class="formFeedback hidden">∗ Please provide a name for pick-up.</div>
           <div class="labelComponentPair">
             <label for="userName">Name: </label>
             <input id="userName" name="userName" required/>
           </div>
 
-          <div id="emailFeedback" class="formFeedback">∗ Please enter a valid email address.</div>
+          <div id="emailFeedback" class="formFeedback hidden">∗ Please enter a valid email address.</div>
           <div class="labelComponentPair">
             <label for="userEmail">Email: </label>
             <input type="email" id="userEmail" name="userEmail" required/>
           </div>
 
-          <div id="ticketsFeedback" class="formFeedback">∗ Please pre-order at least 1 ticket.</div>
+          <div id="ticketsFeedback" class="formFeedback hidden">∗ Please pre-order at least 1 ticket.</div>
           <div class="labelComponentPair">
             <label for="numTickets">Number of Tickets: </label>
             <input type="number" id="numTickets" name="numTickets" value="1" min="1" required/>
@@ -163,5 +163,6 @@
 
   <script type="text/javascript" src="scripts/jquery-3.6.0.js"></script>
   <script type="text/javascript" src="scripts/cookie-banner.js"></script>
+  <script type="text/javascript" src="scripts/ticket-validation.js"></script>
 </body>
 </html>
